@@ -1189,4 +1189,10 @@
 /* dark skin: an empty slot kept the light theme's 40 % white fill, a light-grey box on a dark page */
 .dp-dark .dp-slot:not(:has(.dp-card)) { background: rgba(255, 255, 255, 0.03); border-color: #5b6470; }
 .dp-dark.locked .dp-slot:not(:has(.dp-card)) { background: transparent; border-color: #3a3d42; }
+/* "Accept current counts" sits in the alert box, which is light in every skin: it keeps the light .dp-btn-secondary
+   colours there (the dark-skin rule gave it #d6dadf text on the cream box), and outranks Unraid's button rules like
+   the buttons above. */
+.dp-wrapper .dp-edit-alert button.dp-accept-smart { background: transparent; color: #334155; border: 1px solid #cbd5e1; }
+.dp-wrapper .dp-edit-alert button.dp-accept-smart:hover,
+.dp-wrapper .dp-edit-alert button.dp-accept-smart:focus-visible { background: #f1f5f9 !important; color: #334155; border-color: #94a3b8; }
 /* ===== END theme-proof buttons ===== */
